@@ -169,7 +169,7 @@ function card(p){
    <span class="plat"><i style="background:${pc}"></i>${pn}</span>
    <h4>${esc(p.nome)}</h4>
    ${p.preco_original&&d?`<span class="de">${brl(p.preco_original)}</span>`:""}
-   <span class="por">${off?"Indisponível":brl(p.preco)}</span>
+   <span class="por">${off?"Indisponível":brl(p.preco)}${p.preco_outros&&!off?`<small style="font:600 11px Inter;color:var(--sub)"> no Pix</small>`:""}</span>
    ${p.avaliacao?`<span class="nota">★ ${p.avaliacao.toFixed(1)}${p.vendidos?` · ${esc(p.vendidos)} vendidos`:""}</span>`:""}
    <button class="btn" onclick="abrir('${esc(p.id)}')">${off?"Ver alternativas":"Ver oferta"}</button>
   </div></article>`;
@@ -208,7 +208,7 @@ function abrir(id){
   <div class="foto"><img src="${esc(p.imagem)}" alt="${esc(p.nome)}"></div>
   <h2>${esc(p.nome)}</h2>
   ${p.preco_original&&d?`<span class="de">${brl(p.preco_original)}</span> <span class="badge" style="position:static">-${d}%</span>`:""}
-  <div class="por" style="font-size:26px">${off?"Oferta encerrada":brl(p.preco)}</div>
+  <div class="por" style="font-size:26px">${off?"Oferta encerrada":brl(p.preco)}${p.preco_outros&&!off?` <small style="font:600 13px Inter;color:var(--sub)">no Pix · ou ${brl(p.preco_outros)} em outros meios</small>`:""}</div>
   ${p.avaliacao?`<div class="nota">★ ${p.avaliacao.toFixed(1)}${p.vendidos?` · ${esc(p.vendidos)} vendidos`:""}</div>`:""}
   ${p.descricao?`<p class="d">${esc(p.descricao)}</p>`:""}
   <p style="font-size:12px;color:var(--sub)">Preço conferido em ${esc((p.verificado_em||p.data||"").split("-").reverse().join("/"))}. Pode mudar na loja.</p>
