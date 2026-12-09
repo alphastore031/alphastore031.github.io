@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alpha Store — Achados de tecnologia com preço de verdade</title>
+<meta name="description" content="Ofertas de tecnologia selecionadas da Shopee e do Mercado Livre: setup, fones, gadgets e acessórios.">
+<meta name="theme-color" content="#0B0B12">
+<meta property="og:title" content="Alpha Store — Ofertas de tecnologia">
+<meta property="og:description" content="Achados de tecnologia com preço de verdade. Shopee e Mercado Livre.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B12;--card:#14141F;--line:#262636;--roxo:#8B5CF6;--ciano:#22D3EE;--verde:#22C55E;--txt:#F4F4F8;--sub:#A1A1B5;--shopee:#EE4D2D;--ml:#FFE600}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:40px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(11,11,18,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Montserrat;font-weight:800;letter-spacing:.14em;font-size:15px}
+.brand img{width:36px;height:36px;border-radius:10px}
+.top .ig{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line)}
+.top .ig svg{width:16px;height:16px}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 12px;margin:0 0 12px}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--txt);font:500 15px Inter;padding:13px 0}
+.search svg{width:18px;height:18px;color:var(--sub)}
+
+/* aviso afiliado */
+.aviso{font-size:12px;color:var(--sub);text-align:center;padding:8px 16px;border-bottom:1px solid var(--line);background:#0E0E17}
+
+/* banners */
+.banners{position:relative;margin:18px 0 6px;border-radius:22px;overflow:hidden;border:1px solid rgba(139,92,246,.35)}
+.slides{display:flex;transition:transform .5s ease}
+.slide{min-width:100%;padding:30px 24px;min-height:170px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;
+ background:radial-gradient(400px 220px at 100% 0%,rgba(139,92,246,.45),transparent 70%),radial-gradient(380px 220px at 0% 100%,rgba(34,211,238,.25),transparent 70%),#11111B}
+.slide small{color:var(--ciano);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.slide h2{font-family:Montserrat;font-weight:800;font-size:clamp(24px,6vw,40px);line-height:1.08;margin:8px 0 6px}
+.slide p{color:#D4D4E0;font-size:15px}
+.slide .cta{margin-top:14px;align-self:flex-start;background:linear-gradient(90deg,var(--roxo),var(--ciano));color:#0B0B12;font-weight:700;padding:10px 16px;border-radius:999px;font-size:14px}
+.dots{position:absolute;bottom:12px;right:16px;display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#3A3A50}.dots i.on{background:var(--ciano)}
+
+/* categorias e filtros */
+.sec{margin-top:22px}
+.sec h3{font-family:Montserrat;font-weight:800;font-size:19px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.sec h3 .n{font:600 12px Inter;color:var(--sub)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:9px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap}
+.chip.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.filtros select{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:9px 10px;font:600 13px Inter}
+
+/* grade */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card .img{aspect-ratio:1;background:#fff;display:block;position:relative}
+.card .img img{width:100%;height:100%;object-fit:contain}
+.badge{position:absolute;top:8px;left:8px;background:var(--verde);color:#06210F;font-weight:800;font-size:12px;padding:4px 8px;border-radius:8px}
+.num{position:absolute;top:8px;right:8px;background:rgba(11,11,18,.85);color:#fff;font-weight:700;font-size:11px;padding:4px 7px;border-radius:8px}
+.plat{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--sub)}
+.plat i{width:8px;height:8px;border-radius:50%}
+.body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.body h4{font-size:13.5px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.de{font-size:12px;color:var(--sub);text-decoration:line-through}
+.por{font-family:Montserrat;font-weight:800;font-size:19px;color:var(--verde)}
+.nota{font-size:11.5px;color:#FBBF24}
+.btn{margin-top:auto;display:block;text-align:center;font-weight:700;font-size:13.5px;padding:10px;border-radius:12px;background:linear-gradient(90deg,var(--roxo),var(--ciano));color:#0B0B12}
+.card.off{opacity:.55}.card.off .btn{background:#2A2A3A;color:var(--sub)}
+.vazio{grid-column:1/-1;text-align:center;padding:50px 20px;border:1px dashed var(--line);border-radius:18px;color:var(--sub)}
+.vazio b{display:block;color:var(--txt);font-family:Montserrat;font-size:18px;margin-bottom:6px}
+
+/* modal oferta */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center}
+.modal.on{display:flex}
+.sheet{background:var(--bg);border:1px solid var(--line);border-radius:22px 22px 0 0;width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:16px}
+@media(min-width:700px){.modal{align-items:center}.sheet{border-radius:22px}}
+.sheet .x{float:right;font-size:26px;line-height:1;color:var(--sub);padding:4px 8px}
+.sheet .foto{background:#fff;border-radius:16px;aspect-ratio:1;display:flex;margin:8px 0 14px}
+.sheet .foto img{width:100%;object-fit:contain}
+.sheet h2{font-size:18px;line-height:1.3;margin:6px 0}
+.sheet p.d{color:#D4D4E0;font-size:14.5px;line-height:1.5;margin:8px 0}
+.sheet .acts{display:flex;gap:8px;margin-top:14px}
+.sheet .acts a{flex:1;text-align:center;padding:13px;border-radius:14px;font-weight:700}
+.wa{background:#25D366;color:#062B14}
+.cmp{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13.5px}
+.cmp b{display:block;margin-bottom:6px}
+.cmp div{display:flex;justify-content:space-between;padding:4px 0}
+.rel{margin-top:18px}.rel .grid{grid-template-columns:repeat(2,1fr)}
+
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--sub);font-size:12.5px;line-height:1.6}
+footer a{color:var(--ciano);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <a class="brand" href="./"><img src="logo.png" alt="Alpha Store">ALPHA STORE</a>
+   <a class="ig" href="https://www.instagram.com/alphastore_031/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@alphastore_031</a>
+  </div>
+  <label class="search">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+   <input id="q" type="search" placeholder="Buscar produto ou nº da oferta" autocomplete="off">
+  </label>
+ </div>
+</header>
+<div class="aviso">Divulgamos links de afiliado da Shopee e do Mercado Livre. Podemos receber comissão pelas compras, sem custo extra pra você.</div>
+
+<main class="wrap">
+ <div class="banners" id="banners"><div class="slides" id="slides"></div><div class="dots" id="dots"></div></div>
+
+ <section class="sec">
+  <h3>Categorias</h3>
+  <div class="chips" id="cats"></div>
+  <div class="filtros">
+   <select id="fPlat"><option value="">Todas as lojas</option><option value="shopee">Shopee</option><option value="mercadolivre">Mercado Livre</option></select>
+   <select id="fPreco"><option value="">Qualquer preço</option><option value="20">Até R$ 20</option><option value="50">Até R$ 50</option><option value="100">Até R$ 100</option></select>
+   <select id="fDesc"><option value="">Qualquer desconto</option><option value="20">20% ou mais</option><option value="40">40% ou mais</option></select>
+   <select id="fOrd"><option value="novos">Mais recentes</option><option value="desc">Maiores descontos</option><option value="menor">Menor preço</option><option value="vendidos">Mais vendidos</option></select>
+  </div>
+ </section>
+
+ <section class="sec">
+  <h3 id="titulo">Todas as ofertas <span class="n" id="cont"></span></h3>
+  <div class="grid" id="grid"></div>
+ </section>
+</main>
+
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+
+<footer>
+ <b style="color:var(--txt)">Alpha Store</b> — Tecnologia boa, preço de verdade.<br>
+ Preços, estoque e condições podem mudar a qualquer momento na loja. Confira sempre na página do produto antes de comprar.<br>
+ Somos afiliados da Shopee e do Mercado Livre e podemos receber comissão pelas compras feitas pelos nossos links.<br>
+ <a href="https://www.instagram.com/alphastore_031/" target="_blank" rel="noopener">Siga no Instagram</a> · Atualizado em <span id="upd"></span>
+</footer>
+
+<script>
+const CATS=["Setup e games","Fones e áudio","Celular e acessórios","Carregadores e cabos","Gadgets","Smartwatch","Casa inteligente","Ferramentas"];
+const ESPECIAIS=[["","Tudo"],["ofertas-do-dia","🔥 Ofertas do dia"],["mais-vendidos","Mais vendidos"],["maiores-descontos","Maiores descontos"],["ate-20","Até R$ 20"],["ate-50","Até R$ 50"],["ate-100","Até R$ 100"]];
+let DATA={produtos:[],banners:[]},cat="";
+const $=s=>document.querySelector(s);
+const brl=v=>v==null?"":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const desc=p=>p.preco_original&&p.preco_original>p.preco?Math.round((1-p.preco/p.preco_original)*100):0;
+const ativa=p=>(p.status||"ativa")==="ativa";
+const platInfo=p=>p.plataforma==="shopee"?["Shopee","var(--shopee)"]:["Mercado Livre","var(--ml)"];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hoje=()=>DATA.atualizado_em;
+
+function card(p){
+ const d=desc(p),[pn,pc]=platInfo(p),off=!ativa(p);
+ return `<article class="card${off?" off":""}">
+  <a class="img" href="${off?"#":esc(p.link)}" ${off?"":'target="_blank" rel="nofollow sponsored noopener"'} data-id="${esc(p.id)}" onclick="return clique(event,'${esc(p.id)}')">
+   <img src="${esc(p.imagem)}" alt="${esc(p.nome)}" loading="lazy">
+   ${d?`<span class="badge">-${d}%</span>`:""}<span class="num">#${esc(p.id)}</span></a>
+  <div class="body">
+   <span class="plat"><i style="background:${pc}"></i>${pn}</span>
+   <h4>${esc(p.nome)}</h4>
+   ${p.preco_original&&d?`<span class="de">${brl(p.preco_original)}</span>`:""}
+   <span class="por">${off?"Indisponível":brl(p.preco)}</span>
+   ${p.avaliacao?`<span class="nota">★ ${p.avaliacao.toFixed(1)}${p.vendidos?` · ${esc(p.vendidos)} vendidos`:""}</span>`:""}
+   <button class="btn" onclick="abrir('${esc(p.id)}')">${off?"Ver alternativas":"Ver oferta"}</button>
+  </div></article>`;
+}
+function clique(e,id){const p=DATA.produtos.find(x=>x.id===id);if(!p||!ativa(p)){e.preventDefault();abrir(id);return false}return true}
+
+function filtrar(){
+ const q=$("#q").value.trim().toLowerCase().replace("#",""),pl=$("#fPlat").value,pr=+$("#fPreco").value||0,dc=+$("#fDesc").value||0,ord=$("#fOrd").value;
+ let L=DATA.produtos.slice();
+ if(q) L=L.filter(p=>p.id.replace(/^0+/,"")===q.replace(/^0+/,"")||(p.nome+" "+(p.categoria||"")+" "+(p.descricao||"")).toLowerCase().includes(q));
+ if(cat==="ofertas-do-dia") L=L.filter(p=>p.data===hoje()||p.oferta_do_dia);
+ else if(cat==="mais-vendidos") L=L.filter(p=>p.vendidos_num>0);
+ else if(cat==="maiores-descontos") L=L.filter(p=>desc(p)>=30);
+ else if(cat.startsWith("ate-")) L=L.filter(p=>p.preco<=+cat.slice(4));
+ else if(cat) L=L.filter(p=>p.categoria===cat);
+ if(pl) L=L.filter(p=>p.plataforma===pl);
+ if(pr) L=L.filter(p=>p.preco<=pr);
+ if(dc) L=L.filter(p=>desc(p)>=dc);
+ const s={novos:(a,b)=>(b.data||"").localeCompare(a.data||"")||b.id.localeCompare(a.id),desc:(a,b)=>desc(b)-desc(a),menor:(a,b)=>a.preco-b.preco,vendidos:(a,b)=>(b.vendidos_num||0)-(a.vendidos_num||0)}[ord];
+ L.sort((a,b)=>(ativa(b)-ativa(a))||s(a,b));
+ $("#cont").textContent=L.length?`(${L.length})`:"";
+ $("#grid").innerHTML=L.length?L.map(card).join(""):
+  (DATA.produtos.length?`<div class="vazio"><b>Nada encontrado</b>Tente outra busca ou limpe os filtros.</div>`
+   :`<div class="vazio"><b>As primeiras ofertas estão chegando ⚡</b>Estamos conferindo preços e avaliações. Siga o <a href="https://www.instagram.com/alphastore_031/" style="color:var(--ciano)">@alphastore_031</a> pra ver em primeira mão.</div>`);
+}
+
+function abrir(id){
+ const p=DATA.produtos.find(x=>x.id===id);if(!p)return;
+ const d=desc(p),[pn]=platInfo(p),off=!ativa(p);
+ const url=location.origin+location.pathname+"?oferta="+p.id;
+ const wa="https://wa.me/?text="+encodeURIComponent(`Olha essa oferta da Alpha Store: ${p.nome} — ${url}`);
+ const rel=DATA.produtos.filter(x=>x.id!==p.id&&x.categoria===p.categoria&&ativa(x)).slice(0,4);
+ const cmp=p.comparar?DATA.produtos.find(x=>x.id===p.comparar):null;
+ $("#sheet").innerHTML=`<button class="x" onclick="fechar()" aria-label="Fechar">×</button>
+  <span class="plat">${pn} · Oferta #${esc(p.id)}</span>
+  <div class="foto"><img src="${esc(p.imagem)}" alt="${esc(p.nome)}"></div>
+  <h2>${esc(p.nome)}</h2>
+  ${p.preco_original&&d?`<span class="de">${brl(p.preco_original)}</span> <span class="badge" style="position:static">-${d}%</span>`:""}
+  <div class="por" style="font-size:26px">${off?"Oferta encerrada":brl(p.preco)}</div>
+  ${p.avaliacao?`<div class="nota">★ ${p.avaliacao.toFixed(1)}${p.vendidos?` · ${esc(p.vendidos)} vendidos`:""}</div>`:""}
+  ${p.descricao?`<p class="d">${esc(p.descricao)}</p>`:""}
+  <p style="font-size:12px;color:var(--sub)">Preço conferido em ${esc((p.verificado_em||p.data||"").split("-").reverse().join("/"))}. Pode mudar na loja.</p>
+  ${cmp?`<div class="cmp"><b>Comparando nas duas lojas</b><div><span>${platInfo(p)[0]}</span><span>${brl(p.preco)}</span></div><div><span>${platInfo(cmp)[0]}</span><span>${brl(cmp.preco)}</span></div><small style="color:var(--sub)">${esc(p.comparar_nota||"Confira frete e prazo em cada loja.")}</small></div>`:""}
+  <div class="acts">${off?"":`<a class="btn" href="${esc(p.link)}" target="_blank" rel="nofollow sponsored noopener">${p.plataforma==="shopee"?"Comprar na Shopee":"Comprar no Mercado Livre"}</a>`}<a class="wa" href="${wa}" target="_blank" rel="noopener">WhatsApp</a></div>
+  ${rel.length?`<div class="rel"><h3 style="font-family:Montserrat;margin-top:6px">${off?"Alternativas parecidas":"Produtos relacionados"}</h3><div class="grid">${rel.map(card).join("")}</div></div>`:""}`;
+ $("#modal").classList.add("on");history.replaceState(null,"","?oferta="+p.id);
+}
+function fechar(){$("#modal").classList.remove("on");history.replaceState(null,"",location.pathname)}
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")fechar()});
+
+function banners(){
+ const B=DATA.banners||[];
+ $("#slides").innerHTML=B.map(b=>`<div class="slide" onclick="setCat('${esc(b.filtro)}')"><small>Alpha Store</small><h2>${esc(b.titulo)}</h2><p>${esc(b.texto)}</p><span class="cta">Ver agora</span></div>`).join("");
+ $("#dots").innerHTML=B.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("");
+ let i=0;setInterval(()=>{if(!B.length)return;i=(i+1)%B.length;$("#slides").style.transform=`translateX(-${i*100}%)`;document.querySelectorAll("#dots i").forEach((d,k)=>d.classList.toggle("on",k===i))},5000);
+}
+function setCat(c){cat=c;const all=[...ESPECIAIS,...CATS.map(x=>[x,x])];$("#titulo").firstChild.textContent=((all.find(x=>x[0]===c)||[,"Todas as ofertas"])[1]||"Todas as ofertas").replace("Tudo","Todas as ofertas")+" ";
+ document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("on",b.dataset.c===c));filtrar();document.querySelector("#cats").scrollIntoView({block:"start",behavior:"smooth"})}
+function chips(){$("#cats").innerHTML=[...ESPECIAIS,...CATS.map(x=>[x,x])].map(([v,l])=>`<button class="chip${v===cat?" on":""}" data-c="${esc(v)}" onclick="setCat(this.dataset.c)">${esc(l)}</button>`).join("")}
+
+["q","fPlat","fPreco","fDesc","fOrd"].forEach(id=>$("#"+id).addEventListener("input",filtrar));
+fetch("produtos.json?v="+Date.now()).then(r=>r.json()).then(d=>{DATA=d;$("#upd").textContent=(d.atualizado_em||"").split("-").reverse().join("/");chips();banners();filtrar();
+ const o=new URLSearchParams(location.search).get("oferta");if(o)abrir(o.padStart(3,"0"));}).catch(()=>{chips();filtrar()});
+</script>
+</body>
+</html>

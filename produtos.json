@@ -1,0 +1,9 @@
+{
+  "atualizado_em": "2026-12-09",
+  "banners": [
+    {"titulo": "Ofertas do dia", "texto": "Achados de tecnologia conferidos hoje", "filtro": "ofertas-do-dia"},
+    {"titulo": "Setup com preço de verdade", "texto": "Periféricos, iluminação e acessórios", "filtro": "Setup e games"},
+    {"titulo": "Até R$ 50", "texto": "Achadinhos que cabem no bolso", "filtro": "ate-50"}
+  ],
+  "produtos": []
+}
