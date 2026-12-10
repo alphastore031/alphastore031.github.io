@@ -153,7 +153,7 @@ const ESPECIAIS=[["","Tudo"],["ofertas-do-dia","🔥 Ofertas do dia"],["mais-ven
 let DATA={produtos:[],banners:[]},cat="";
 const $=s=>document.querySelector(s);
 const brl=v=>v==null?"":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-const desc=p=>p.preco_original&&p.preco_original>p.preco?Math.round((1-p.preco/p.preco_original)*100):0;
+const desc=p=>p.desconto!=null?p.desconto:p.preco_original&&p.preco_original>p.preco?Math.round((1-p.preco/p.preco_original)*100):0;
 const ativa=p=>(p.status||"ativa")==="ativa";
 const platInfo=p=>p.plataforma==="shopee"?["Shopee","var(--shopee)"]:["Mercado Livre","var(--ml)"];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
