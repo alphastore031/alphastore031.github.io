@@ -1,25 +1,25 @@
 {
-  "atualizado": "2026-12-10T00:30:43",
-  "ofertas": 13,
-  "links_afiliado": 13,
-  "feed_pronto": 3,
-  "reels_pronto": 3,
-  "publicados": 10,
-  "proximo": {
-    "quando": "2026-12-10T12:00",
-    "tipo": "FEED",
-    "oferta": "011"
-  },
-  "instagram": {
-    "data": "2026-12-09",
-    "posts": 13,
-    "seguidores": 731,
-    "visitas7d": "5"
-  },
-  "pendencias": [
-    "Confirmar se o cadastro de afiliado da Shopee foi aprovado.",
-    "Pelo celular: fixar os 3 posts institucionais e criar os 9 destaques (passo a passo em 20 - Manuais e instruções\\Como fixar posts e criar destaques (celular).md; capas em 01 - Identidade visual\\Capas dos destaques).",
-    "(Agente 09, 09/12) Instagram mostra 2 novas notificações em Mensagens diretas — ver no celular se há dúvida de compra. Nenhum comentário nos posts."
-  ],
-  "fala": "A Alpha Store tem 13 ofertas cadastradas e 10 posts de oferta publicados. Prontos para postar: 3 de feed e 3 reels. O próximo é um post de feed da oferta 011, hoje às 12:00. No Instagram são 731 seguidores. Você tem 3 pendências para resolver."
+    "atualizado":  "2026-12-10T22:10:11",
+    "ofertas":  17,
+    "links_afiliado":  17,
+    "feed_pronto":  4,
+    "reels_pronto":  4,
+    "publicados":  17,
+    "proximo":  {
+                    "quando":  "2026-12-11T08:00",
+                    "tipo":  "REELS",
+                    "oferta":  "001"
+                },
+    "instagram":  {
+                      "data":  "2026-12-10",
+                      "posts":  20,
+                      "seguidores":  727,
+                      "visitas7d":  "6"
+                  },
+    "pendencias":  [
+                       "Criar a skill \"Alpha Store\" no console da Amazon (passo a passo em 18 - Código e automações\\alexa\\COMO CONECTAR NA ALEXA.md, etapas 1, 2, 3 e 5).",
+                       "Pelo celular: fixar os 3 posts institucionais e criar os 9 destaques (passo a passo em 20 - Manuais e instruções\\Como fixar posts e criar destaques (celular).md; capas em 01 - Identidade visual\\Capas dos destaques).",
+                       "(Agente 09, 10/12) Instagram mostra 4 novas notificações em Mensagens diretas e 2 solicitações para seguir — ver no celular se há dúvida de compra. Nenhum comentário nos posts (detalhe em 17 - Relatórios de desempenho\\diario.md)."
+                   ],
+    "fala":  "A Alpha Store tem 17 ofertas cadastradas e 17 posts de oferta publicados. Prontos para postar: 4 de feed e 4 reels. O próximo é um reels da oferta 001, amanhã às 08:00. No Instagram são 727 seguidores. Você tem 3 pendências para resolver."
 }
