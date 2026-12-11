@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Store — Andamento</title>
+<style>
+  :root { --bg:#0A0918; --card:#15132b; --roxo:#9B30FF; --ciano:#1FD8F0; --txt:#F4F2FF; --sub:#a9a4c8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family:Bahnschrift, "Segoe UI", system-ui, sans-serif; padding:20px; max-width:720px; margin-inline:auto; }
+  h1 { margin:0 0 4px; font-size:26px; background:linear-gradient(90deg,var(--roxo),var(--ciano)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .quando { color:var(--sub); font-size:13px; margin-bottom:18px; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; }
+  .card { background:var(--card); border-radius:12px; padding:14px; border:1px solid #2a2650; }
+  .num { font-size:30px; font-weight:700; }
+  .rot { color:var(--sub); font-size:13px; }
+  h2 { font-size:16px; margin:22px 0 8px; color:var(--ciano); }
+  .fala { background:var(--card); border-left:3px solid var(--roxo); padding:12px 14px; border-radius:8px; line-height:1.45; }
+  ul { margin:0; padding-left:18px; line-height:1.5; }
+</style>
+</head>
+<body>
+<h1>Alpha Store</h1>
+<div class="quando" id="quando"></div>
+<div class="grade" id="grade"></div>
+<h2>Próximo post</h2><div class="card" id="proximo"></div>
+<h2>Pendências suas</h2><div class="card"><ul id="pend"></ul></div>
+<h2>O que a Alexa fala</h2><div class="fala" id="fala"></div>
+<script>
+const S = {
+    "atualizado":  "2026-12-10T22:10:11",
+    "ofertas":  17,
+    "links_afiliado":  17,
+    "feed_pronto":  4,
+    "reels_pronto":  4,
+    "publicados":  17,
+    "proximo":  {
+                    "quando":  "2026-12-11T08:00",
+                    "tipo":  "REELS",
+                    "oferta":  "001"
+                },
+    "instagram":  {
+                      "data":  "2026-12-10",
+                      "posts":  20,
+                      "seguidores":  727,
+                      "visitas7d":  "6"
+                  },
+    "pendencias":  [
+                       "Criar a skill \"Alpha Store\" no console da Amazon (passo a passo em 18 - Código e automações\\alexa\\COMO CONECTAR NA ALEXA.md, etapas 1, 2, 3 e 5).",
+                       "Pelo celular: fixar os 3 posts institucionais e criar os 9 destaques (passo a passo em 20 - Manuais e instruções\\Como fixar posts e criar destaques (celular).md; capas em 01 - Identidade visual\\Capas dos destaques).",
+                       "(Agente 09, 10/12) Instagram mostra 4 novas notificações em Mensagens diretas e 2 solicitações para seguir — ver no celular se há dúvida de compra. Nenhum comentário nos posts (detalhe em 17 - Relatórios de desempenho\\diario.md)."
+                   ],
+    "fala":  "A Alpha Store tem 17 ofertas cadastradas e 17 posts de oferta publicados. Prontos para postar: 4 de feed e 4 reels. O próximo é um reels da oferta 001, amanhã às 08:00. No Instagram são 727 seguidores. Você tem 3 pendências para resolver."
+};
+function render(s) {
+  const fmt = iso => new Date(iso).toLocaleString('pt-BR', { dateStyle:'short', timeStyle:'short' });
+  document.getElementById('quando').textContent = 'Atualizado em ' + fmt(s.atualizado);
+  const cards = [
+    ['Ofertas', s.ofertas], ['Posts de oferta publicados', s.publicados],
+    ['Feed pronto', s.feed_pronto], ['Reels prontos', s.reels_pronto],
+    ['Links de afiliado', s.links_afiliado], ['Seguidores', s.instagram ? s.instagram.seguidores : '—']
+  ];
+  document.getElementById('grade').innerHTML = cards.map(([r,n]) => `<div class="card"><div class="num">${n}</div><div class="rot">${r}</div></div>`).join('');
+  document.getElementById('proximo').textContent = s.proximo ? `${s.proximo.tipo} da oferta ${s.proximo.oferta} — ${fmt(s.proximo.quando)}` : 'Nada no calendário.';
+  const ul = document.getElementById('pend');
+  ul.innerHTML = '';
+  (s.pendencias.length ? s.pendencias : ['Nenhuma pendência.']).forEach(t => { const li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+  document.getElementById('fala').textContent = s.fala;
+}
+if (S) render(S); else fetch('status.json', { cache:'no-store' }).then(r => r.json()).then(render);
+</script>
+</body>
+</html>
