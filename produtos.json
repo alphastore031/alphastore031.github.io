@@ -23,7 +23,7 @@
    "nome": "Fone JBL Tune 730BT Over-Ear Bluetooth 6.0",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 271.02,
+   "preco": 269,
    "preco_original": 359,
    "preco_outros": null,
    "avaliacao": 4.9,
@@ -210,6 +210,7 @@
   },
   {
    "id": "011",
+   "status": "pausada",
    "nome": "Roku Streaming Stick HD com controle por voz",
    "categoria": "Gadgets",
    "plataforma": "mercadolivre",
