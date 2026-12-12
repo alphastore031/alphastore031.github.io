@@ -39,6 +39,7 @@
   },
   {
    "id": "002",
+   "desconto": 52,
    "nome": "Fone Bluetooth Dapon H02D Dobrável com Microfone",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
@@ -172,6 +173,7 @@
   },
   {
    "id": "009",
+   "desconto": 62,
    "nome": "Power Bank 20.000mAh 22,5W Universal com Display",
    "categoria": "Carregadores e cabos",
    "plataforma": "mercadolivre",
@@ -191,6 +193,7 @@
   },
   {
    "id": "010",
+   "desconto": 44,
    "nome": "Caixa de Som Aiwa Boombox 200W IP66",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
@@ -401,7 +404,7 @@
   },
   {
    "id": "021",
-   "nome": "Mini Caixa de Som K12 para Karaokê com microfone (a partir de)",
+   "nome": "A partir de: Mini Caixa de Som K12 Karaokê com microfone",
    "categoria": "Fones e áudio",
    "plataforma": "shopee",
    "preco": 29.99,
@@ -420,6 +423,7 @@
   },
   {
    "id": "022",
+   "desconto": 43,
    "nome": "Caixa de Som Aiwa SP-01 20W Bluetooth IP65 RGB",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
@@ -439,6 +443,7 @@
   },
   {
    "id": "023",
+   "desconto": 59,
    "nome": "Fone sem fio Aiwa AWS-EB-05-B Bluetooth IPX4",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
