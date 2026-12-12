@@ -28,29 +28,31 @@
 <h2>O que a Alexa fala</h2><div class="fala" id="fala"></div>
 <script>
 const S = {
-    "atualizado":  "2026-12-10T22:10:11",
-    "ofertas":  17,
-    "links_afiliado":  17,
-    "feed_pronto":  4,
+    "atualizado":  "2026-12-11T22:11:39",
+    "ofertas":  20,
+    "links_afiliado":  20,
+    "feed_pronto":  5,
     "reels_pronto":  4,
-    "publicados":  17,
+    "publicados":  23,
     "proximo":  {
-                    "quando":  "2026-12-11T08:00",
+                    "quando":  "2026-12-12T08:00",
                     "tipo":  "REELS",
-                    "oferta":  "001"
+                    "oferta":  "002"
                 },
     "instagram":  {
-                      "data":  "2026-12-10",
-                      "posts":  20,
-                      "seguidores":  727,
-                      "visitas7d":  "6"
+                      "data":  "2026-12-11",
+                      "posts":  26,
+                      "seguidores":  729,
+                      "visitas7d":  "12"
                   },
     "pendencias":  [
                        "Criar a skill \"Alpha Store\" no console da Amazon (passo a passo em 18 - Código e automações\\alexa\\COMO CONECTAR NA ALEXA.md, etapas 1, 2, 3 e 5).",
                        "Pelo celular: fixar os 3 posts institucionais e criar os 9 destaques (passo a passo em 20 - Manuais e instruções\\Como fixar posts e criar destaques (celular).md; capas em 01 - Identidade visual\\Capas dos destaques).",
-                       "(Agente 09, 10/12) Instagram mostra 4 novas notificações em Mensagens diretas e 2 solicitações para seguir — ver no celular se há dúvida de compra. Nenhum comentário nos posts (detalhe em 17 - Relatórios de desempenho\\diario.md)."
+                       "(Agente 09, 11/12) Instagram: 4 mensagens diretas não lidas e 2 solicitações para seguir — conferir no celular. Nenhum comentário nos posts (detalhe em 17 - Relatórios de desempenho\\diario.md).",
+                       "(Agente 01, 11/12) Os agentes da manhã não rodaram no horário pelo 2º dia seguido. Em 10/12 começaram só ~09:05; em 11/12, até 10:54 nenhum agente tinha rodado (nem o 01, marcado para 06:30) e o Reels das 08:00 (oferta 001) não saiu. Em 10/12 o disparo das 12h também falhou por limite de uso do app. O que fazer: deixar o computador ligado, sem suspender, com o app Claude aberto desde antes das 06:30 (Windows: Configurações → Sistema → Energia → \"Suspender\" = Nunca quando conectado); se o limite de uso continuar estourando, avaliar reduzir rodadas (por exemplo, juntar QA e publicação) ou subir o plano.",
+                       "(Agente 08, 11/12 12:20) No Meta Business Suite a figurinha de link não arrasta: fica sempre no centro da tela. Nos Stories de 11/12 12h, as telas 011 e 006 saíram sem link, porque ali a figurinha cobriria o produto ou o nome. Decidir: (a) aceitar a figurinha no centro, (b) o Agente 11 deixar a faixa do meio das telas livre (por volta de 900–1000 px), ou (c) postar pelo celular. Obs.: o Business Suite abriu no ativo \"Treina Fortin\"; o agente trocou para \"Alpha Store\". · (Agente 08, 11/12 19:30) Nos Stories das 19h a figurinha foi movida disparando eventos de mouse por javascript (o arraste comum não funciona): as 4 ofertas saíram com link, abaixo do cartão/produto. Se der certo de novo, este item pode ser apagado."
                    ],
-    "fala":  "A Alpha Store tem 17 ofertas cadastradas e 17 posts de oferta publicados. Prontos para postar: 4 de feed e 4 reels. O próximo é um reels da oferta 001, amanhã às 08:00. No Instagram são 727 seguidores. Você tem 3 pendências para resolver."
+    "fala":  "A Alpha Store tem 20 ofertas cadastradas e 23 posts de oferta publicados. Prontos para postar: 5 de feed e 4 reels. O próximo é um reels da oferta 002, amanhã às 08:00. No Instagram são 729 seguidores. Você tem 5 pendências para resolver."
 };
 function render(s) {
   const fmt = iso => new Date(iso).toLocaleString('pt-BR', { dateStyle:'short', timeStyle:'short' });
