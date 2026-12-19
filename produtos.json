@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "banners": [
   {
    "titulo": "Ofertas do dia",
@@ -54,7 +54,7 @@
    "link": "https://meli.la/1XZztnG",
    "descricao": "Bluetooth 5.1, usa sem fio ou com cabo P2, dobrável, controle no fone e carregamento USB-C.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -191,19 +191,19 @@
    "link": "https://meli.la/2F9Pftx",
    "descricao": "Carregador portátil de 20.000mAh e 22,5W, compatível com iPhone, Samsung, Motorola e Xiaomi.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-16",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
   {
    "id": "010",
-   "desconto": 49,
+   "desconto": 47,
    "nome": "Caixa de Som Aiwa Boombox 200W IP66",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 1367,
+   "preco": 1414,
    "preco_original": 2699,
-   "preco_outros": 1409,
+   "preco_outros": null,
    "avaliacao": 4.9,
    "vendidos": "+50mil",
    "vendidos_num": 50000,
@@ -211,7 +211,7 @@
    "link": "https://meli.la/2Xuowf9",
    "descricao": "Caixa Bluetooth de 200W, resistente à água e poeira (IP66) e até 30h de bateria, segundo o anúncio.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -221,9 +221,9 @@
    "nome": "Roku Streaming Stick HD com controle por voz",
    "categoria": "Gadgets",
    "plataforma": "mercadolivre",
-   "preco": 253.2,
+   "preco": 193.25,
    "preco_original": null,
-   "preco_outros": null,
+   "preco_outros": 210.05,
    "avaliacao": 4.9,
    "vendidos": "+100mil",
    "vendidos_num": 100000,
@@ -231,7 +231,7 @@
    "link": "https://meli.la/1nGHpBA",
    "descricao": "Transforma a TV em smart: liga no HDMI e na USB da TV, sem tomada. Controle remoto por voz e Wi-Fi de longo alcance.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-16",
+   "verificado_em": "2026-12-19",
    "oferta_do_dia": true
   },
   {
@@ -239,7 +239,7 @@
    "nome": "Fone soundcore P30i by Anker com cancelamento de ruído",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 189,
+   "preco": 209,
    "preco_original": 389,
    "preco_outros": null,
    "avaliacao": 4.9,
@@ -249,9 +249,10 @@
    "link": "https://meli.la/13SAUut",
    "descricao": "Cancelamento de ruído adaptativo, Bluetooth 5.4 com conexão dupla e até 45h com o estojo (segundo o fabricante). O estojo vira suporte de celular.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
-   "oferta_do_dia": true
+   "oferta_do_dia": true,
+   "desconto": 46
   },
   {
    "id": "013",
@@ -259,7 +260,7 @@
    "nome": "Echo Show 5 (3ª geração) com Alexa",
    "categoria": "Casa inteligente",
    "plataforma": "mercadolivre",
-   "preco": 679.9,
+   "preco": 697,
    "preco_original": null,
    "preco_outros": null,
    "avaliacao": 4.8,
@@ -269,7 +270,7 @@
    "link": "https://meli.la/2j5mWxS",
    "descricao": "Alexa com tela touch de 5,5 polegadas, câmera para videochamadas e música por Wi-Fi ou Bluetooth. Loja oficial Alexa.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -288,7 +289,7 @@
    "link": "https://meli.la/1d3icgP",
    "descricao": "Cancelamento de ruído ativo de até 50 dB com 4 modos, até 47h com o estojo, Bluetooth 6.0 e resistência IPX4 contra respingos, segundo o anúncio. Loja oficial QCY.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true,
    "desconto": 35
@@ -485,7 +486,7 @@
    "link": "https://s.shopee.com.br/3LTED9oa1L",
    "descricao": "Mouse com fio, iluminação Rainbow com 7 modos, 6 botões, DPI ajustável até 3600 e cabo trançado de 1,5 m. Loja oficial Pichau.",
    "data": "2026-12-17",
-   "verificado_em": "2026-12-16",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -504,7 +505,7 @@
    "link": "https://meli.la/2oSP9ku",
    "descricao": "6 posições com elevação de até 18 cm, dobrável e leve (285 g), com capa para transporte. Para notebooks de 14\" a 20\". Loja oficial Hytalux.",
    "data": "2026-12-17",
-   "verificado_em": "2026-12-17",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -524,7 +525,7 @@
    "link": "https://meli.la/1JoAGSC",
    "descricao": "Preço da opção com 1 lâmpada. Controle por Alexa, Google Home ou app Tuya, 16 milhões de cores, bivolt, 10 W e 800 lm, segundo o anúncio.",
    "data": "2026-12-17",
-   "verificado_em": "2026-12-16",
+   "verificado_em": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -625,6 +626,26 @@
    "descricao": "Gancho ergonômico para treino e corrida, resistente a água e suor (IPX5), display LED com o nível da bateria e Bluetooth 5.4, segundo o anúncio. Inova Loja Oficial, enviado do Brasil.",
    "verificado_em": "2026-12-18",
    "data": "2026-12-18",
+   "status": "ativa",
+   "oferta_do_dia": true
+  },
+  {
+   "id": "037",
+   "nome": "Inova Headphone Bluetooth com Rádio FM, Cartão de Memória e AUX",
+   "categoria": "Fones e áudio",
+   "plataforma": "shopee",
+   "preco": 79.99,
+   "preco_original": 149,
+   "preco_outros": null,
+   "desconto": 46,
+   "avaliacao": 4.9,
+   "vendidos": "+3mil",
+   "vendidos_num": 3000,
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mh-mqptlo69awhvf6",
+   "link": "https://s.shopee.com.br/5LEN30L0qJ",
+   "descricao": "Toca por Bluetooth no celular ou MP3 direto do cartão Micro SD (até 32 GB), tem rádio FM, microfone para atender ligações e acompanha cabo AUX, segundo o anúncio. Preço da cor Preto. Inova Loja Oficial, enviado do Brasil.",
+   "verificado_em": "2026-12-18",
+   "data": "2026-12-19",
    "status": "ativa",
    "oferta_do_dia": true
   },
