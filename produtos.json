@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-22",
  "banners": [
   {
    "titulo": "Ofertas do dia",
@@ -23,9 +23,9 @@
    "nome": "Fone JBL Tune 730BT Over-Ear Bluetooth 6.0",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 299.99,
-   "preco_original": null,
-   "preco_outros": null,
+   "preco": 257.51,
+   "preco_original": 347.16,
+   "preco_outros": 279.9,
    "avaliacao": 4.9,
    "vendidos": "+10mil",
    "vendidos_num": 10000,
@@ -33,10 +33,10 @@
    "link": "https://meli.la/1GimK2r",
    "descricao": "JBL Pure Bass, drivers de 40 mm, multiponto, 2 microfones e até 76h de bateria, segundo o anúncio.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "status": "ativa",
    "oferta_do_dia": true,
-   "desconto": null
+   "desconto": 26
   },
   {
    "id": "002",
@@ -54,7 +54,7 @@
    "link": "https://meli.la/1XZztnG",
    "descricao": "Bluetooth 5.1, usa sem fio ou com cabo P2, dobrável, controle no fone e carregamento USB-C.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -112,17 +112,17 @@
    "link": "https://meli.la/314hm5j",
    "descricao": "Mousepad grande de superfície control para jogos, 49 x 42 cm.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-18",
-   "status": "ativa",
-   "oferta_do_dia": true
+   "verificado_em": "2026-12-22",
+   "status": "esgotada",
+   "oferta_do_dia": false
   },
   {
    "id": "006",
    "nome": "Samsung Galaxy Fit3 Tela AMOLED 1.6\"",
    "categoria": "Smartwatch",
    "plataforma": "mercadolivre",
-   "preco": 249.9,
-   "preco_original": 299,
+   "preco": 264.99,
+   "preco_original": 399,
    "preco_outros": null,
    "avaliacao": 4.9,
    "vendidos": "+10mil",
@@ -131,17 +131,17 @@
    "link": "https://meli.la/1BsekQy",
    "descricao": "Pulseira inteligente Samsung com tela AMOLED, monitor cardíaco e resistência à água.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-18",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true,
-   "desconto": 16
+   "desconto": 33
   },
   {
    "id": "007",
    "nome": "Smartwatch Amazfit BIP 6 com GPS",
    "categoria": "Smartwatch",
    "plataforma": "mercadolivre",
-   "preco": 589,
+   "preco": 569,
    "preco_original": 799,
    "preco_outros": null,
    "avaliacao": 4.9,
@@ -151,10 +151,10 @@
    "link": "https://meli.la/1NYmYEh",
    "descricao": "Relógio inteligente Amazfit com GPS e pulseira de silicone.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-18",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true,
-   "desconto": 26
+   "desconto": 28
   },
   {
    "id": "008",
@@ -171,7 +171,7 @@
    "link": "https://meli.la/2JwEef3",
    "descricao": "Carregador portátil turbo de 10.000mAh e 20W com display digital.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-18",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -191,17 +191,17 @@
    "link": "https://meli.la/2F9Pftx",
    "descricao": "Carregador portátil de 20.000mAh e 22,5W, compatível com iPhone, Samsung, Motorola e Xiaomi.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true
   },
   {
    "id": "010",
-   "desconto": 47,
+   "desconto": 45,
    "nome": "Caixa de Som Aiwa Boombox 200W IP66",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 1414,
+   "preco": 1460,
    "preco_original": 2699,
    "preco_outros": null,
    "avaliacao": 4.9,
@@ -211,7 +211,7 @@
    "link": "https://meli.la/2Xuowf9",
    "descricao": "Caixa Bluetooth de 200W, resistente à água e poeira (IP66) e até 30h de bateria, segundo o anúncio.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -249,7 +249,7 @@
    "link": "https://meli.la/13SAUut",
    "descricao": "Cancelamento de ruído adaptativo, Bluetooth 5.4 com conexão dupla e até 45h com o estojo (segundo o fabricante). O estojo vira suporte de celular.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true,
    "desconto": 46
@@ -260,7 +260,7 @@
    "nome": "Echo Show 5 (3ª geração) com Alexa",
    "categoria": "Casa inteligente",
    "plataforma": "mercadolivre",
-   "preco": 697,
+   "preco": 699,
    "preco_original": null,
    "preco_outros": null,
    "avaliacao": 4.8,
@@ -270,7 +270,7 @@
    "link": "https://meli.la/2j5mWxS",
    "descricao": "Alexa com tela touch de 5,5 polegadas, câmera para videochamadas e música por Wi-Fi ou Bluetooth. Loja oficial Alexa.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -279,20 +279,20 @@
    "nome": "Fone sem fio QCY T13 Pro Bluetooth 6.0 com ANC 50 dB",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 174,
+   "preco": 198.89,
    "preco_original": 269,
    "preco_outros": null,
-   "avaliacao": 4.9,
+   "avaliacao": 4.8,
    "vendidos": "+1mil",
    "vendidos_num": 1000,
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_710044-MLA112795686288_072026-F.webp",
    "link": "https://meli.la/1d3icgP",
    "descricao": "Cancelamento de ruído ativo de até 50 dB com 4 modos, até 47h com o estojo, Bluetooth 6.0 e resistência IPX4 contra respingos, segundo o anúncio. Loja oficial QCY.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-19",
+   "verificado_em": "2026-12-22",
    "status": "ativa",
    "oferta_do_dia": true,
-   "desconto": 35
+   "desconto": 26
   },
   {
    "id": "015",
@@ -300,7 +300,7 @@
    "nome": "Smartwatch Samsung Galaxy Watch8 40mm BT Galaxy AI",
    "categoria": "Smartwatch",
    "plataforma": "mercadolivre",
-   "preco": 1025,
+   "preco": 1035,
    "preco_original": 2707,
    "preco_outros": null,
    "avaliacao": 4.9,
@@ -310,7 +310,7 @@
    "link": "https://meli.la/1DrFohv",
    "descricao": "Tela 50% mais luminosa, monitoramento do sono com detecção de apneia, treinador de corrida e 32 GB de memória, segundo o anúncio. Loja oficial Samsung.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-20",
+   "verificado_em": "2026-12-21",
    "status": "ativa",
    "oferta_do_dia": true
   },
