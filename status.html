@@ -28,27 +28,28 @@
 <h2>O que a Alexa fala</h2><div class="fala" id="fala"></div>
 <script>
 const S = {
-    "atualizado":  "2026-12-27T22:14:58",
-    "ofertas":  60,
-    "links_afiliado":  58,
-    "feed_pronto":  27,
-    "reels_pronto":  29,
-    "publicados":  42,
+    "atualizado":  "2026-12-29T12:44:39",
+    "ofertas":  66,
+    "links_afiliado":  61,
+    "feed_pronto":  36,
+    "reels_pronto":  31,
+    "publicados":  43,
     "proximo":  {
-                    "quando":  "2026-12-28T08:00",
+                    "quando":  "2026-12-29T13:00",
                     "tipo":  "REELS",
-                    "oferta":  "043"
+                    "oferta":  "053"
                 },
     "instagram":  {
-                      "data":  "2026-12-27",
-                      "posts":  70,
-                      "seguidores":  726,
-                      "visitas7d":  "18"
+                      "data":  "2026-12-28",
+                      "posts":  76,
+                      "seguidores":  724,
+                      "visitas7d":  "15"
                   },
     "pendencias":  [
-                       "(Agente 09, 25/12; igual em 27/12) Direct com 3 conversas não lidas: https://www.instagram.com/direct/inbox/",
+                       "(Agente 09, 25/12; igual em 29/12) Direct com 3 conversas não lidas: https://www.instagram.com/direct/inbox/",
+                       "(Agente 09, 27/12 22h) Instagram no Chrome: a conta ativa era a pessoal e o agente trocou para alphastore_031, sem senha, só para ler os números. Depois da troca, a pessoal deixou de aparecer em \"Trocar de conta\", então não deu para voltar. Se quiser usá-la no Chrome, entre nela de novo.",
                        "(Claude, 13/12) Vídeos de pessoas usando produtos: falta autorização por escrito e arquivo original do criador, ou um vídeo filmado pelo dono. Candidatos e mensagem pronta em 12 - Conteúdos em produção\\VIDEOS-DE-USO_candidatos-e-autorizacao.md.",
-                       "(Claude, 12/12) Deixar o PC ligado das 06:30 às 22:30. Em 12/12 foi desligado às 09:00 e religado às 18:59; por isso só saiu 1 post até as 19h. O Windows também suspende após 30 min parado (Configurações \u003e Sistema \u003e Energia \u003e Suspender = Nunca, na tomada).",
+                       "(Claude, 12/12) Deixar o PC ligado das 06:30 às 22:30. Em 12/12 foi desligado às 09:00 e religado às 18:59; por isso só saiu 1 post até as 19h. O Windows também suspende após 30 min parado (Configurações \u003e Sistema \u003e Energia \u003e Suspender = Nunca, na tomada). · (Agente 01, 28/12) em 26/12 nenhum agente rodou; em 27/12 não há registro entre 14:03 e 21:10 (causa não verificada), e o QA das 15:15 e o Agente 08 das 16h e 19h não aparecem no log. Hoje a rodada das 06:30 saiu no horário · (Agente 01, 29/12) de novo: nenhum agente registrou nada entre 28/12 09:15 e 29/12 12:33 (causa não verificada). Por isso os Stories de hoje 12h ficaram prontos depois do horário e faltou a conferência das 22h de ontem",
                        "Criar a skill \"Alpha Store\" no console da Amazon (passo a passo em 18 - Código e automações\\alexa\\COMO CONECTAR NA ALEXA.md, etapas 1, 2, 3 e 5).",
                        "Pelo celular: fixar os 3 posts institucionais e criar os 9 destaques (passo a passo em 20 - Manuais e instruções\\Como fixar posts e criar destaques (celular).md; capas em 01 - Identidade visual\\Capas dos destaques).",
                        "(Agente 09, 13/12) Instagram: 5 mensagens diretas não lidas e 2 solicitações para seguir — conferir no celular. Nenhum comentário nos posts (detalhe em 17 - Relatórios de desempenho\\diario.md).",
@@ -58,12 +59,12 @@ const S = {
                        "(Agente 03, 13/12) Decidir: quando o preço de uma oferta muda, o Agente 03 pode trocar também a coluna Preço da planilha e o CSV? Hoje ele só marca \"Preço mudou\" e anota o valor novo. Afeta agora 007, 008, 010, 011, 013, 015, 020 e 022.",
                        "(Agente 03, 18/12) OFERTA-031 (suporte articulado para monitor, MLB80583852) sem link de afiliado: o gerador do Mercado Livre respondeu \"Este produto não cumpre com os requisitos do Programa\". Decidir: tirar a 031 do calendário ou trocar por outro anúncio do mesmo produto (Agente 02). Até lá, não publicar.",
                        "(Agente 01, 19/12) Artes de feed com preço velho não foram refeitas por 2 dias seguidos (17 e 18/12). Resultado: o feed 019 de 18/12 19h não saiu e a reserva 027 também não entrou. Causa: o Agente 05 (10:00) só refaz a arte depois que o Agente 03 (08:00) confirma o preço; com os atrasos os dois rodam quase juntos, o 05 termina antes e não há rodada à tarde. O que fazer (escolha uma): (a) autorizar o Agente 05 a refazer a arte com o preço da revalidação mais recente do Agente 03 (o QA reconfere no dia); ou (b) mudar o horário do Agente 05 para depois do 03 (por exemplo 12:30) ou criar uma 2ª rodada às 16:00. Hoje há 4 artes nessa situação: 021, 022 (20/12), 019 e 020 (21/12). · (Agente 01, 20/12) Em 19/12 o Agente 05 refez 022 e 020, mas 019 e 021 continuam com a arte velha (019 pelo 4º dia). Tirei as duas do feed de 20 e 21/12 (entram 030 e 032, já prontas); 019 foi para 22/12 19h. A decisão (a) ou (b) acima continua pendente. · (Agente 01, 21/12) 019 e 021 seguem com arte velha (019 desde 17/12) e a 027 entrou na mesma situação (subiu para R$ 314,90). As três saíram da grade; a decisão (a) ou (b) continua pendente · (Agente 01, 22/12) o Agente 03 gravou nas fichas os preços de 21/12 (019 R$ 268,36 Pix / R$ 298,18; 021 R$ 33,99; 027 R$ 327,18; 030 R$ 99), então o Agente 05 já pode refazer as artes; a decisão (a) ou (b) segue pendente para os próximos casos",
-                       "(Agente 01, 23/12) Agente 11 (Stories) não termina o trabalho. As rodadas de 19, 20 e 22/12 constam como interrompidas no app, e a última linha dele no log é de 18/12. Na de 22/12 a última ação foi um comando do PowerShell, sem resposta depois; pode ser um pedido de permissão esperando você, mas não confirmei. O que fazer: (1) abrir a sessão mais recente do \"Alpha 11 — Designer de Stories\" e ver se há um pedido de permissão; se fizer sentido, permitir; (2) decidir se as instruções dele podem mudar: hoje ele só gera sequência que ainda NÃO tem PNG, então nunca refaz telas com defeito. · (Agente 01, 24/12) em 23/12 ele rodou até o fim e registrou no log (sem telas a gerar, porque faltavam os textos). O item (1) parece resolvido; a decisão (2) continua com você",
+                       "(Agente 01, 23/12) Agente 11 (Stories) não termina o trabalho. As rodadas de 19, 20 e 22/12 constam como interrompidas no app, e a última linha dele no log é de 18/12. Na de 22/12 a última ação foi um comando do PowerShell, sem resposta depois; pode ser um pedido de permissão esperando você, mas não confirmei. O que fazer: (1) abrir a sessão mais recente do \"Alpha 11 — Designer de Stories\" e ver se há um pedido de permissão; se fizer sentido, permitir; (2) decidir se as instruções dele podem mudar: hoje ele só gera sequência que ainda NÃO tem PNG, então nunca refaz telas com defeito. · (Agente 01, 24/12) em 23/12 ele rodou até o fim e registrou no log (sem telas a gerar, porque faltavam os textos). O item (1) parece resolvido; a decisão (2) continua com você · (Agente 01, 28/12) sem nenhuma linha dele no log desde 23/12 (24, 25 e 27/12); quem gerou telas foi o Agente 05. Abra a tarefa \"Alpha 11\" no app e veja se está ativa e se há um pedido de permissão esperando · (Agente 01, 29/12) ainda sem nenhuma linha dele no log desde 23/12; as 18 telas de hoje foram feitas pelo Agente 05. Abra a tarefa Alpha 11 no app e veja se está ligada ou esperando permissão",
                        "(Agente 01, 25/12) Preços de 043 e 044 ficaram sem conferir por 2 dias seguidos (23 e 24/12). O Agente 03 confere no máximo 10 ofertas por dia e não chegou nelas; as duas vão ao feed amanhã. Pedi que comece por elas hoje. Decidir: (a) mudar a tarefa do Agente 03 para conferir sempre primeiro as ofertas dos próximos 2 dias do calendário, ou (b) aumentar o limite para 15.",
-                       "(Agente 03, 25/12) Shopee pediu captcha no Chrome (\"Verifique para continuar\") ao abrir os links de produto. O agente não pode resolver. Abrir https://s.shopee.com.br/6L73zTIFtd no Chrome, completar a verificação e ver se abre o Tripé BD-17 (oferta 052). Enquanto isso, a 052 fica sem link liberado e as ofertas da Shopee ficam sem reconferência. · (Agente 02, 25/12) O captcha também bloqueou a busca da Shopee e o painel de afiliados: sem produto novo da Shopee hoje. · (Agente 03, 27/12 13:06) O captcha CONTINUA ao abrir o link da 052 (o painel de afiliados da Shopee abre normalmente); nenhuma oferta da Shopee reconferida hoje.",
+                       "(Agente 03, 25/12) Shopee pediu captcha no Chrome (\"Verifique para continuar\") ao abrir os links de produto. O agente não pode resolver. Abrir https://s.shopee.com.br/6L73zTIFtd no Chrome, completar a verificação e ver se abre o Tripé BD-17 (oferta 052). Enquanto isso, a 052 fica sem link liberado e as ofertas da Shopee ficam sem reconferência. · (Agente 02, 25/12) O captcha também bloqueou a busca da Shopee e o painel de afiliados: sem produto novo da Shopee hoje. · (Agente 03, 27/12 13:06) O captcha CONTINUA ao abrir o link da 052 (o painel de afiliados da Shopee abre normalmente); nenhuma oferta da Shopee reconferida hoje. · (Agente 01, 28/12) 2 rodadas seguidas bloqueadas (25 e 27/12). Em palavras simples: a Shopee quer confirmar que há uma pessoa no Chrome, e só você pode fazer isso. Abra o link acima no Chrome, resolva a verificação e avise. Enquanto isso, 4 Reels, 3 feeds e 3 sequências de Stories ficam parados · (Agente 03, 28/12 08:05) O captcha CONTINUA ao abrir o link da 052; nenhuma oferta da Shopee reconferida · (Agente 01, 29/12) continua: bloqueou também em 28/12 (3 dias de rodada seguidos: 25, 27 e 28/12). Só você resolve: abra o link acima no Chrome e complete a verificação",
                        "(Agente 01, 27/12, sugestão do Agente 04) Ofertas de Natal 033, 034 e 035 no site ainda diziam \"Chega antes do Natal\" em 25/12, prazo já vencido. Decidir: tirar as três do site ou só apagar a frase."
                    ],
-    "fala":  "A Alpha Store tem 60 ofertas cadastradas e 42 posts de oferta publicados. Prontos para postar: 27 de feed e 29 reels. O próximo é um reels da oferta 043, amanhã às 08:00. No Instagram são 726 seguidores. Você tem 16 pendências para resolver."
+    "fala":  "A Alpha Store tem 66 ofertas cadastradas e 43 posts de oferta publicados. Prontos para postar: 36 de feed e 31 reels. O próximo é um reels da oferta 053, hoje às 13:00. No Instagram são 724 seguidores. Você tem 17 pendências para resolver."
 };
 function render(s) {
   const fmt = iso => new Date(iso).toLocaleString('pt-BR', { dateStyle:'short', timeStyle:'short' });
