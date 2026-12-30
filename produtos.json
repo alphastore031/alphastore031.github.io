@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "banners": [
   {
    "titulo": "Ofertas do dia",
@@ -171,7 +171,7 @@
    "link": "https://meli.la/2JwEef3",
    "descricao": "Carregador portátil turbo de 10.000mAh e 20W com display digital.",
    "data": "2026-12-09",
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-28",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -249,7 +249,7 @@
    "link": "https://meli.la/13SAUut",
    "descricao": "Cancelamento de ruído adaptativo, Bluetooth 5.4 com conexão dupla e até 45h com o estojo (segundo o fabricante). O estojo vira suporte de celular.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-28",
    "status": "ativa",
    "oferta_do_dia": true,
    "desconto": 46
@@ -289,7 +289,7 @@
    "link": "https://meli.la/1d3icgP",
    "descricao": "Cancelamento de ruído ativo de até 50 dB com 4 modos, até 47h com o estojo, Bluetooth 6.0 e resistência IPX4 contra respingos, segundo o anúncio. Loja oficial QCY.",
    "data": "2026-12-10",
-   "verificado_em": "2026-12-22",
+   "verificado_em": "2026-12-28",
    "status": "ativa",
    "oferta_do_dia": true,
    "desconto": 26
@@ -386,7 +386,7 @@
    "link": "https://meli.la/1o5Afzw",
    "descricao": "Full HD 1080p para videochamadas, ajuste automático de iluminação RightLight, protetor de privacidade e microfone integrado. Loja oficial Logitech.",
    "data": "2026-12-11",
-   "verificado_em": "2026-12-24",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true,
    "desconto": 16
@@ -396,9 +396,9 @@
    "nome": "Headset Gamer Havit H2002d P3 (PS/Xbox/PC)",
    "categoria": "Fones e áudio",
    "plataforma": "mercadolivre",
-   "preco": 211.46,
-   "preco_original": 329,
-   "preco_outros": null,
+   "preco": 168.15,
+   "preco_original": 200.2,
+   "preco_outros": 177,
    "avaliacao": 4.9,
    "vendidos": "+100mil",
    "vendidos_num": 100000,
@@ -406,10 +406,10 @@
    "link": "https://meli.la/1Y8AjXt",
    "descricao": "Com microfone, conector P3 compatível com PS3, PS4, Xbox e PC e cabo de 1,7 m. Loja oficial HAVIT.",
    "data": "2026-12-11",
-   "verificado_em": "2026-12-24",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true,
-   "desconto": 35
+   "desconto": 16
   },
   {
    "id": "021",
@@ -705,7 +705,7 @@
    "link": "https://meli.la/29ehnwS",
    "descricao": "HDMI 4K para espelhar no monitor ou TV, portas USB, rede RJ45 e leitor de cartões SD, com carregamento pela porta USB-C enquanto usa, segundo o anúncio. Cabo de 13 cm. Vendido por PCMD Eletroinfo.",
    "data": "2026-12-20",
-   "verificado_em": "2026-12-25",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -725,7 +725,7 @@
    "link": "https://meli.la/1NmCMXX",
    "descricao": "Teclado mecânico com switch marrom, layout ABNT2, retroiluminação RGB, resistente a salpicos e 12 meses de garantia de fábrica, segundo o anúncio. Vendido por INFO 2000 (MercadoLíder), enviado pelo Full.",
    "data": "2026-12-21",
-   "verificado_em": "2026-12-24",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -925,7 +925,7 @@
    "link": "https://meli.la/2d29ZYn",
    "descricao": "Captação cardioide, tripé e suporte articulado inclusos e luz RGB que apaga ao silenciar, segundo o anúncio. A cor da luz muda sozinha e não pode ser fixada. Loja oficial Antuvi.",
    "data": "2026-12-24",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -945,7 +945,7 @@
    "link": "https://meli.la/1VX4G55",
    "descricao": "2 ventoinhas de 14 cm, 8 posições de inclinação e LED azul, para notebooks de até 17\", segundo o anúncio. Loja oficial Coolcold, enviado pelo Full.",
    "data": "2026-12-24",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -965,7 +965,7 @@
    "link": "https://meli.la/2C71ikh",
    "descricao": "6 tomadas e 2 portas USB, com interruptor que corta a energia ao detectar sobrecarga e plástico resistente ao fogo, segundo o anúncio. Vendido por Solaraia, enviado pelo Full.",
    "data": "2026-12-25",
-   "verificado_em": "2026-12-25",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -985,7 +985,7 @@
    "link": "https://meli.la/271NUc8",
    "descricao": "Carrega iPhone, Apple Watch e AirPods ao mesmo tempo, com encaixe magnético e até 15W no celular, segundo o anúncio. Adaptador de tomada não incluso. Loja oficial Basike, enviado pelo Full.",
    "data": "2026-12-25",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -1045,7 +1045,7 @@
    "link": "https://meli.la/1Y18F8J",
    "descricao": "Compacta (31 x 6 cm), cabe embaixo do monitor, com som estéreo de 6W RMS e controle de volume. Com fio: usa USB para energia e P2 para o áudio, sem Bluetooth. Loja oficial Coolmusic, enviado pelo Full.",
    "data": "2026-12-27",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
@@ -1065,7 +1065,7 @@
    "link": "https://meli.la/2g8BnP4",
    "descricao": "Duas saídas, USB-A e USB-C, com 30W em cada porta (60W no total), segundo o anúncio. Corpo em liga de alumínio e cabo USB-C trançado incluído. Loja oficial Beda Professional, enviado pelo Full.",
    "data": "2026-12-27",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-29",
    "status": "ativa",
    "oferta_do_dia": true
   },
