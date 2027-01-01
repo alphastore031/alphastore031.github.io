@@ -48,6 +48,20 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,18,.86);backdrop-f
 .dots{position:absolute;bottom:12px;right:16px;display:flex;gap:6px}
 .dots i{width:7px;height:7px;border-radius:50%;background:#3A3A50}.dots i.on{background:var(--ciano)}
 
+/* visto no vídeo */
+.vv{padding:22px 0 4px}
+.vv h1{font-family:Montserrat;font-weight:800;font-size:clamp(25px,7vw,40px);line-height:1.1;text-wrap:balance}
+.vv>p{color:#D4D4E0;font-size:15px;margin:6px 0 16px}
+.v1{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.v1 .f{background:#fff;display:flex}.v1 .f img{width:100%;object-fit:contain;aspect-ratio:1}
+.v1 .t{padding:14px;display:flex;flex-direction:column;gap:5px;justify-content:center}
+.v1 h2{font-size:15.5px;line-height:1.3;font-weight:600}.v1 .por{font-size:25px}
+.v1 .btn{margin-top:8px;padding:13px 10px;font-size:14.5px}
+.vs{display:flex;gap:10px;overflow-x:auto;margin:12px -16px 0;padding:0 16px 6px;scrollbar-width:none}.vs::-webkit-scrollbar{display:none}
+.vs button{flex:none;width:112px;text-align:left}.vs .f{background:#fff;border-radius:14px;overflow:hidden;display:block}.vs img{width:100%;aspect-ratio:1;object-fit:contain;display:block}
+.vs span.n{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;line-height:1.3;margin:7px 0 2px}.vs b{font:800 15px Montserrat;color:var(--verde)}
+@media(min-width:700px){.v1{grid-template-columns:260px 1fr}.v1 .t{padding:24px}.v1 h2{font-size:20px}.v1 .por{font-size:32px}.v1 .btn{align-self:flex-start;padding:13px 24px}.vs button{width:150px}}
+
 /* categorias e filtros */
 .sec{margin-top:22px}
 .sec h3{font-family:Montserrat;font-weight:800;font-size:19px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
@@ -112,14 +126,14 @@ footer a{color:var(--ciano);font-weight:600}
   </div>
   <label class="search">
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-   <input id="q" type="search" placeholder="Buscar produto ou nº da oferta" autocomplete="off">
+   <input id="q" type="search" placeholder="Nº da oferta ou nome do produto" autocomplete="off">
   </label>
  </div>
 </header>
 <div class="aviso">Divulgamos links de afiliado da Shopee e do Mercado Livre. Podemos receber comissão pelas compras, sem custo extra pra você.</div>
 
 <main class="wrap">
- <div class="banners" id="banners"><div class="slides" id="slides"></div><div class="dots" id="dots"></div></div>
+ <section class="vv" id="vv" hidden></section>
 
  <section class="sec">
   <h3>Categorias</h3>
@@ -148,7 +162,7 @@ footer a{color:var(--ciano);font-weight:600}
 </footer>
 
 <script>
-const CATS=["Decoração de Natal","Setup e games","Fones e áudio","Celular e acessórios","Carregadores e cabos","Gadgets","Smartwatch","Casa inteligente","Ferramentas"];
+const CATS=["Setup e games","Fones e áudio","Celular e acessórios","Carregadores e cabos","Gadgets","Smartwatch","Casa inteligente","Ferramentas","Decoração de Natal"];
 const ESPECIAIS=[["","Tudo"],["ofertas-do-dia","🔥 Ofertas do dia"],["mais-vendidos","Mais vendidos"],["maiores-descontos","Maiores descontos"],["ate-20","Até R$ 20"],["ate-50","Até R$ 50"],["ate-100","Até R$ 100"]];
 let DATA={produtos:[],banners:[]},cat="";
 const $=s=>document.querySelector(s);
@@ -220,18 +234,25 @@ function abrir(id){
 function fechar(){$("#modal").classList.remove("on");history.replaceState(null,"",location.pathname)}
 $("#modal").addEventListener("click",e=>{if(e.target.id==="modal")fechar()});
 
-function banners(){
- const B=DATA.banners||[];
- $("#slides").innerHTML=B.map(b=>`<div class="slide" onclick="setCat('${esc(b.filtro)}')"><small>Alpha Store</small><h2>${esc(b.titulo)}</h2><p>${esc(b.texto)}</p><span class="cta">Ver agora</span></div>`).join("");
- $("#dots").innerHTML=B.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("");
- let i=0;setInterval(()=>{if(!B.length)return;i=(i+1)%B.length;$("#slides").style.transform=`translateX(-${i*100}%)`;document.querySelectorAll("#dots i").forEach((d,k)=>d.classList.toggle("on",k===i))},5000);
+function vistos(){
+ // DATA.videos = [{id, em}]: só entra o Reels cuja hora já chegou, do mais novo para o mais antigo
+ const ja=(DATA.videos||[]).filter(v=>Date.parse(v.em)<=Date.now()).sort((a,b)=>Date.parse(b.em)-Date.parse(a.em)).map(v=>v.id);
+ const L=[...new Set(ja)].map(i=>DATA.produtos.find(p=>p.id===i)).filter(p=>p&&ativa(p)).slice(0,7),p=L[0];if(!p)return;
+ const d=desc(p),[pn]=platInfo(p);
+ $("#vv").hidden=false;
+ $("#vv").innerHTML=`<h1>Viu no vídeo? Está aqui.</h1><p>O produto do último Reels vem primeiro.</p>
+ <div class="v1"><a class="f" href="${esc(p.link)}" target="_blank" rel="nofollow sponsored noopener"><img src="${esc(p.imagem)}" alt=""></a><div class="t"><h2>${esc(p.nome)}</h2>
+ ${p.avaliacao?`<span class="nota">★ ${p.avaliacao.toFixed(1)}${p.vendidos?` · ${esc(p.vendidos)} vendidos`:""}</span>`:""}
+ ${d?`<span class="de">${brl(p.preco_original)}</span>`:""}<span class="por">${brl(p.preco)}</span>
+ <a class="btn" href="${esc(p.link)}" target="_blank" rel="nofollow sponsored noopener">Ver ${p.plataforma==="shopee"?"na Shopee":"no Mercado Livre"}</a></div></div>
+ <div class="vs">${L.slice(1).map(p=>`<button onclick="abrir('${esc(p.id)}')"><span class="f"><img src="${esc(p.imagem)}" alt=""></span><span class="n">${esc(p.nome)}</span><b>${brl(p.preco)}</b></button>`).join("")}</div>`;
 }
 function setCat(c){cat=c;const all=[...ESPECIAIS,...CATS.map(x=>[x,x])];$("#titulo").firstChild.textContent=((all.find(x=>x[0]===c)||[,"Todas as ofertas"])[1]||"Todas as ofertas").replace("Tudo","Todas as ofertas")+" ";
  document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("on",b.dataset.c===c));filtrar();document.querySelector("#cats").scrollIntoView({block:"start",behavior:"smooth"})}
 function chips(){$("#cats").innerHTML=[...ESPECIAIS,...CATS.map(x=>[x,x])].map(([v,l])=>`<button class="chip${v===cat?" on":""}" data-c="${esc(v)}" onclick="setCat(this.dataset.c)">${esc(l)}</button>`).join("")}
 
 ["q","fPlat","fPreco","fDesc","fOrd"].forEach(id=>$("#"+id).addEventListener("input",filtrar));
-fetch("produtos.json?v="+Date.now()).then(r=>r.json()).then(d=>{DATA=d;$("#upd").textContent=(d.atualizado_em||"").split("-").reverse().join("/");chips();banners();filtrar();
+fetch("produtos.json?v="+Date.now()).then(r=>r.json()).then(d=>{DATA=d;$("#upd").textContent=(d.atualizado_em||"").split("-").reverse().join("/");chips();vistos();filtrar();
  const o=new URLSearchParams(location.search).get("oferta");if(o)abrir(o.padStart(3,"0"));}).catch(()=>{chips();filtrar()});
 </script>
 </body>
