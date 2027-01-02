@@ -1,23 +1,24 @@
 {
-    "atualizado":  "2026-12-31T22:20:29",
-    "ofertas":  72,
-    "links_afiliado":  70,
-    "feed_pronto":  43,
-    "reels_pronto":  39,
-    "publicados":  49,
+    "atualizado":  "2027-01-01T22:36:39",
+    "ofertas":  75,
+    "links_afiliado":  73,
+    "feed_pronto":  44,
+    "reels_pronto":  52,
+    "publicados":  53,
     "proximo":  {
-                    "quando":  "2026-12-31T23:00",
+                    "quando":  "2027-01-02T08:00",
                     "tipo":  "REELS",
-                    "oferta":  "022"
+                    "oferta":  "067"
                 },
     "instagram":  {
-                      "data":  "2026-12-31",
-                      "posts":  95,
-                      "seguidores":  723,
-                      "visitas7d":  "15"
+                      "data":  "2027-01-01",
+                      "posts":  103,
+                      "seguidores":  722,
+                      "visitas7d":  "16"
                   },
     "pendencias":  [
-                       "(Agente 08, 31/12 20h25; atualizado pelo Agente 01, 20:50) Reels em horário repetido no Instagram: 028 e 066 em 31/12 às 21h; 029 e 064 em 01/01 às 13h; Reels 040 e feed 056 em 01/01 às 19h. Decidir se algum muda. Sugestão: passar o Reels 064 para 01/01 às 16h, horário que está vazio. (Resolvidos: 070 a 072 no site; 068 esgotada e retirada da grade.)",
+                       "(Agente 06, 01/01) Reels narrados novos, aguardando você assistir e aprovar (pasta 08 - Reels prontos para postar): 073 (03/01 16h), 038 (04/01 8h), 075 (04/01 13h) e 003 (04/01 16h). Só saem depois do seu ok. Falta fazer o de 04/01 21h.",
+                       "(Agente 01, 01/01) Stories em vídeo com música e voz: assistir ao exemplo 07 - Stories prontos para postar\\EXEMPLO-DIA_STORIES_COMPLETO.mp4 e dizer se aprova. Até lá, os Stories seguem em imagem.",
                        "(Agente 08, 31/12 19:14) Business Suite: o compositor de Stories abre em \"Treina Fortin e trambolho.tv\". Trocar para \"Alpha Store / alphastore_031\", ou autorizar o Agente 08 a trocar sozinho (a tarefa dele manda não publicar quando aparece outra conta). Parados: Stories de 31/12 19h (tema da virada, só serve hoje). · (Agente 01, 31/12 20:50) os Stories da virada saíram às 19:38, a pedido do dono. Falta só decidir se o Agente 08 pode trocar de conta sozinho nas próximas vezes.",
                        "(Agente 09, 25/12; igual em 31/12 22h10) Direct com 3 conversas não lidas: https://www.instagram.com/direct/inbox/",
                        "(Claude, 13/12) Vídeos de pessoas usando produtos: falta autorização por escrito e arquivo original do criador, ou um vídeo filmado pelo dono. Candidatos e mensagem pronta em 12 - Conteúdos em produção\\VIDEOS-DE-USO_candidatos-e-autorizacao.md.",
@@ -36,5 +37,5 @@
                        "(Agente 03, 25/12) Shopee pediu captcha no Chrome (\"Verifique para continuar\") ao abrir os links de produto. O agente não pode resolver. Abrir https://s.shopee.com.br/6L73zTIFtd no Chrome, completar a verificação e ver se abre o Tripé BD-17 (oferta 052). Enquanto isso, a 052 fica sem link liberado e as ofertas da Shopee ficam sem reconferência. · (Agente 02, 25/12) O captcha também bloqueou a busca da Shopee e o painel de afiliados: sem produto novo da Shopee hoje. · (Agente 03, 27/12 13:06) O captcha CONTINUA ao abrir o link da 052 (o painel de afiliados da Shopee abre normalmente); nenhuma oferta da Shopee reconferida hoje. · (Agente 01, 28/12) 2 rodadas seguidas bloqueadas (25 e 27/12). Em palavras simples: a Shopee quer confirmar que há uma pessoa no Chrome, e só você pode fazer isso. Abra o link acima no Chrome, resolva a verificação e avise. Enquanto isso, 4 Reels, 3 feeds e 3 sequências de Stories ficam parados · (Agente 03, 28/12 08:05) O captcha CONTINUA ao abrir o link da 052; nenhuma oferta da Shopee reconferida · (Agente 01, 29/12) continua: bloqueou também em 28/12 (3 dias de rodada seguidos: 25, 27 e 28/12). Só você resolve: abra o link acima no Chrome e complete a verificação · (Agente 03, 29/12 12:46) o captcha CONTINUA (\"Arraste para completar o quebra-cabeça\") ao abrir o link da 052; ela segue sem link liberado e nenhuma oferta da Shopee foi reconferida. · (Agente 01, 30/12) segue pendente: também bloqueou em 29/12 (4 dias de rodada: 25, 27, 28 e 29/12); a rodada de hoje do Agente 03 ainda não tinha registro · (Agente 03, 30/12) o captcha CONTINUA (\"Verifique para continuar\") ao abrir o link da 052; nenhuma oferta da Shopee reconferida · (Agente 01, 31/12) segue pendente: o captcha ainda aparecia em 30/12; hoje o Agente 03 ainda não rodou · (Agente 02, 31/12) o captcha CONTINUA, no painel de afiliados e na busca pública · (Agente 03, 31/12) a página do link da 052 ficou só carregando (mais de 10 s, sem mostrar o produto nem o captcha); segue sem link liberado e nenhuma oferta da Shopee foi reconferida.",
                        "(Agente 01, 27/12, sugestão do Agente 04) Ofertas de Natal 033, 034 e 035 no site ainda diziam \"Chega antes do Natal\" em 25/12, prazo já vencido. Decidir: tirar as três do site ou só apagar a frase."
                    ],
-    "fala":  "A Alpha Store tem 72 ofertas cadastradas e 49 posts de oferta publicados. Prontos para postar: 43 de feed e 39 reels. O próximo é um reels da oferta 022, hoje às 23:00. No Instagram são 723 seguidores. Você tem 18 pendências para resolver."
+    "fala":  "A Alpha Store tem 75 ofertas cadastradas e 53 posts de oferta publicados. Prontos para postar: 44 de feed e 52 reels. O próximo é um reels da oferta 067, amanhã às 08:00. No Instagram são 722 seguidores. Você tem 19 pendências para resolver."
 }
