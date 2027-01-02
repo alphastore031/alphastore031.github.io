@@ -115,6 +115,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,18,.86);backdrop-f
 footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--sub);font-size:12.5px;line-height:1.6}
 footer a{color:var(--ciano);font-weight:600}
 .grupo-wa{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px;padding:18px;border-radius:18px;border:1px solid rgba(37,211,102,.4);background:var(--card)}.grupo-wa span{flex:1 1 220px;color:#D4D4E0;font-size:14px;line-height:1.45}.grupo-wa b{display:block;color:var(--txt);font:800 18px Montserrat;margin-bottom:4px}.grupo-wa i{font-style:normal;font-weight:700;font-size:14px;padding:12px 18px;border-radius:12px;background:#25D366;color:#062B14}
+.grupo-topo{display:block;padding:10px 8px;background:#25D366;color:#062B14;text-align:center;font-weight:700;font-size:14px;line-height:1.35}
+.grupo-fixo{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:8px;padding:14px 20px;border-radius:999px;background:#25D366;color:#062B14;font-weight:800;font-size:15px;box-shadow:0 8px 28px rgba(0,0,0,.5)}
+.grupo-fixo svg{width:20px;height:20px}footer{padding-bottom:90px}
 </style>
 </head>
 <body>
@@ -131,12 +134,13 @@ footer a{color:var(--ciano);font-weight:600}
   </label>
  </div>
 </header>
+<a class="grupo-topo" href="https://chat.whatsapp.com/HHUCZniyA5CICWo9azV3OS" target="_blank" rel="noopener">Entre no grupo grátis de ofertas no WhatsApp</a>
 <div class="aviso">Divulgamos links de afiliado da Shopee e do Mercado Livre. Podemos receber comissão pelas compras, sem custo extra pra você.</div>
 
 <main class="wrap">
  <section class="vv" id="vv" hidden></section>
 
- <a class="grupo-wa" href="https://chat.whatsapp.com/HHUCZniyA5CICWo9azV3OS" target="_blank" rel="noopener"><span><b>Ofertas no seu WhatsApp</b>Entre para os grupos da Alpha Store e receba ofertas selecionadas, cupons e oportunidades de economia.</span><i>Entrar no grupo</i></a>
+ <a class="grupo-wa" href="https://chat.whatsapp.com/HHUCZniyA5CICWo9azV3OS" target="_blank" rel="noopener"><span><b>Ofertas no seu WhatsApp</b>Os achados da Alpha Store direto no seu celular. Entrar é grátis, e só a loja envia mensagens.</span><i>Entrar no grupo</i></a>
 
  <section class="sec">
   <h3>Categorias</h3>
@@ -155,6 +159,7 @@ footer a{color:var(--ciano);font-weight:600}
  </section>
 </main>
 
+<a class="grupo-fixo" href="https://chat.whatsapp.com/HHUCZniyA5CICWo9azV3OS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Entrar no grupo</a>
 <div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
 
 <footer>
@@ -216,8 +221,7 @@ function filtrar(){
 function abrir(id){
  const p=DATA.produtos.find(x=>x.id===id);if(!p)return;
  const d=desc(p),[pn]=platInfo(p),off=!ativa(p);
- const url=location.origin+location.pathname+"?oferta="+p.id;
- const wa="https://wa.me/?text="+encodeURIComponent(`Olha essa oferta da Alpha Store: ${p.nome} — ${url}`);
+ const wa="https://chat.whatsapp.com/HHUCZniyA5CICWo9azV3OS";
  const rel=DATA.produtos.filter(x=>x.id!==p.id&&x.categoria===p.categoria&&ativa(x)).slice(0,4);
  const cmp=p.comparar?DATA.produtos.find(x=>x.id===p.comparar):null;
  $("#sheet").innerHTML=`<button class="x" onclick="fechar()" aria-label="Fechar">×</button>
@@ -230,7 +234,7 @@ function abrir(id){
   ${p.descricao?`<p class="d">${esc(p.descricao)}</p>`:""}
   <p style="font-size:12px;color:var(--sub)">Preço conferido em ${esc((p.verificado_em||p.data||"").split("-").reverse().join("/"))}. Pode mudar na loja.</p>
   ${cmp?`<div class="cmp"><b>Comparando nas duas lojas</b><div><span>${platInfo(p)[0]}</span><span>${brl(p.preco)}</span></div><div><span>${platInfo(cmp)[0]}</span><span>${brl(cmp.preco)}</span></div><small style="color:var(--sub)">${esc(p.comparar_nota||"Confira frete e prazo em cada loja.")}</small></div>`:""}
-  <div class="acts">${off?"":`<a class="btn" href="${esc(p.link)}" target="_blank" rel="nofollow sponsored noopener">${p.plataforma==="shopee"?"Comprar na Shopee":"Comprar no Mercado Livre"}</a>`}<a class="wa" href="${wa}" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="acts">${off?"":`<a class="btn" href="${esc(p.link)}" target="_blank" rel="nofollow sponsored noopener">${p.plataforma==="shopee"?"Comprar na Shopee":"Comprar no Mercado Livre"}</a>`}<a class="wa" href="${wa}" target="_blank" rel="noopener">Grupo de ofertas</a></div>
   ${rel.length?`<div class="rel"><h3 style="font-family:Montserrat;margin-top:6px">${off?"Alternativas parecidas":"Produtos relacionados"}</h3><div class="grid">${rel.map(card).join("")}</div></div>`:""}`;
  $("#modal").classList.add("on");history.replaceState(null,"","?oferta="+p.id);
 }
